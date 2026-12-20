@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <!-- Studio 3D Backdrop -->
+    <radialGradient id="studioBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#1b263b" />
+      <stop offset="60%" stop-color="#0f1522" />
+      <stop offset="100%" stop-color="#090c12" />
+    </radialGradient>
+
+    <!-- Cool Blue Studio Backlight -->
+    <radialGradient id="backGlow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#61AFEF" stop-opacity="0.38" />
+      <stop offset="55%" stop-color="#5eead4" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0f1522" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- 3D Spherical Skin Shading -->
+    <radialGradient id="face3D" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#ECC09C" />
+      <stop offset="45%" stop-color="#D49A72" />
+      <stop offset="82%" stop-color="#AC6E4A" />
+      <stop offset="100%" stop-color="#874F31" />
+    </radialGradient>
+
+    <!-- 3D Neck Shading -->
+    <linearGradient id="neck3D" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8C5436" />
+      <stop offset="45%" stop-color="#C98D67" />
+      <stop offset="100%" stop-color="#7D482D" />
+    </linearGradient>
+
+    <!-- 3D Hair Curl Shading -->
+    <radialGradient id="curl3D" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#3a4152" />
+      <stop offset="45%" stop-color="#1e222d" />
+      <stop offset="100%" stop-color="#0d1017" />
+    </radialGradient>
+
+    <!-- 3D Beard Volume -->
+    <radialGradient id="beard3D" cx="50%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#282d3a" />
+      <stop offset="65%" stop-color="#161922" />
+      <stop offset="100%" stop-color="#0c0e14" />
+    </radialGradient>
+
+    <!-- 3D Tailored Dark Shirt / Jacket -->
+    <linearGradient id="jacket3D" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b3344" />
+      <stop offset="50%" stop-color="#191e29" />
+      <stop offset="100%" stop-color="#0e1118" />
+    </linearGradient>
+
+    <!-- Metallic Glasses Frame -->
+    <linearGradient id="metalFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="50%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#61AFEF" />
+    </linearGradient>
+
+    <!-- Soft Drop Shadow -->
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+    <filter id="blurSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" />
+    </filter>
+  </defs>
+
+  <!-- Backdrop -->
+  <rect width="400" height="400" fill="url(#studioBg)" />
+  <circle cx="200" cy="180" r="170" fill="url(#backGlow)" />
+
+  <!-- Subtle Floating 3D Ring -->
+  <ellipse cx="200" cy="195" rx="146" ry="146" fill="none" stroke="#61AFEF" stroke-width="1.2" stroke-opacity="0.22" />
+
+  <!-- Shoulders & Tailored Dark Shirt (3D Volume) -->
+  <g filter="url(#softShadow)">
+    <path d="M62 400 C68 322, 118 292, 168 284 L232 284 C282 292, 332 322, 338 400 Z" fill="url(#jacket3D)" />
+    <!-- Rim Light on Shoulders -->
+    <path d="M62 400 C68 322, 118 292, 168 284" fill="none" stroke="#5eead4" stroke-width="1.5" stroke-opacity="0.35" />
+    <path d="M232 284 C282 292, 332 322, 338 400" fill="none" stroke="#61AFEF" stroke-width="2" stroke-opacity="0.5" />
+    <!-- Collar V & Placket -->
+    <path d="M168 284 L200 336 L232 284" fill="#10141d" />
+    <path d="M158 280 L182 328 L200 314 L174 276 Z" fill="#232a38" stroke="#61AFEF" stroke-width="0.8" stroke-opacity="0.35" />
+    <path d="M242 280 L218 328 L200 314 L226 276 Z" fill="#232a38" stroke="#61AFEF" stroke-width="0.8" stroke-opacity="0.35" />
+    <line x1="200" y1="314" x2="200" y2="400" stroke="#2c3445" stroke-width="2" />
+    <circle cx="200" cy="348" r="3" fill="#61AFEF" opacity="0.7" />
+    <circle cx="200" cy="378" r="3" fill="#61AFEF" opacity="0.7" />
+  </g>
+
+  <!-- Neck -->
+  <path d="M174 242 L174 294 Q200 314 226 294 L226 242 Z" fill="url(#neck3D)" />
+  <!-- Chin Cast Shadow -->
+  <path d="M174 246 Q200 276 226 246 L226 268 Q200 290 174 268 Z" fill="#4f2917" opacity="0.55" filter="url(#blurSoft)" />
+
+  <!-- Ears with 3D Shading -->
+  <ellipse cx="131" cy="184" rx="11" ry="18" fill="#B57753" />
+  <path d="M129 175 Q125 184 131 193" fill="none" stroke="#854E31" stroke-width="2.2" stroke-linecap="round" />
+  <ellipse cx="269" cy="184" rx="11" ry="18" fill="#B57753" />
+  <path d="M271 175 Q275 184 269 193" fill="none" stroke="#854E31" stroke-width="2.2" stroke-linecap="round" />
+
+  <!-- 3D Sculpted Head -->
+  <g filter="url(#softShadow)">
+    <path d="M135 154 C135 102, 265 102, 265 154 L265 196 C265 238, 232 266, 200 266 C168 266, 135 238, 135 196 Z" fill="url(#face3D)" />
+  </g>
+
+  <!-- Soft Cheek Warmth -->
+  <ellipse cx="158" cy="198" rx="15" ry="9" fill="#d97757" opacity="0.18" filter="url(#blurSoft)" />
+  <ellipse cx="242" cy="198" rx="15" ry="9" fill="#d97757" opacity="0.18" filter="url(#blurSoft)" />
+
+  <!-- 3D Sculpted Beard & Mustache -->
+  <path d="M135 190 C135 228, 160 268, 200 270 C240 268, 265 228, 265 190 L260 190 C256 212, 244 225, 228 229 C217 220, 183 220, 172 229 C156 225, 144 212, 140 190 Z" fill="url(#beard3D)" />
+  <path d="M174 216 Q200 206 226 216 Q220 225 200 221 Q180 225 174 216 Z" fill="#13161e" />
+
+  <!-- Warm Confident Smile -->
+  <path d="M180 224 Q200 239 220 224 Q200 228 180 224 Z" fill="#ffffff" />
+  <path d="M183 225 Q200 234 217 225" fill="none" stroke="#cbd5e1" stroke-width="1" />
+
+  <!-- 3D Nose with Highlight & Shadow -->
+  <path d="M200 174 L195 199 Q200 205 207 199" fill="none" stroke="#955939" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="199" cy="196" rx="3.5" ry="5" fill="#f3ccb0" opacity="0.35" filter="url(#blurSoft)" />
+
+  <!-- Expressive Eyebrows -->
+  <path d="M151 158 Q169 151 186 158" fill="none" stroke="#161922" stroke-width="5.8" stroke-linecap="round" />
+  <path d="M214 158 Q231 151 249 158" fill="none" stroke="#161922" stroke-width="5.8" stroke-linecap="round" />
+
+  <!-- 3D Glossy Eyes -->
+  <g>
+    <ellipse cx="169" cy="176" rx="10" ry="7.2" fill="#f8fafc" />
+    <circle cx="170" cy="176" r="5" fill="#2c1e16" />
+    <circle cx="170" cy="176" r="2.4" fill="#0f0a07" />
+    <circle cx="172" cy="173.8" r="1.8" fill="#ffffff" />
+    <circle cx="168" cy="177.5" r="0.8" fill="#61AFEF" opacity="0.8" />
+
+    <ellipse cx="231" cy="176" rx="10" ry="7.2" fill="#f8fafc" />
+    <circle cx="230" cy="176" r="5" fill="#2c1e16" />
+    <circle cx="230" cy="176" r="2.4" fill="#0f0a07" />
+    <circle cx="232" cy="173.8" r="1.8" fill="#ffffff" />
+    <circle cx="228" cy="177.5" r="0.8" fill="#61AFEF" opacity="0.8" />
+  </g>
+
+  <!-- 3D Wire-Rimmed Glasses with Lens Gloss -->
+  <g stroke="url(#metalFrame)" stroke-width="2.3" fill="#61AFEF" fill-opacity="0.09">
+    <rect x="147" y="163" width="44" height="27" rx="11" />
+    <rect x="209" y="163" width="44" height="27" rx="11" />
+    <path d="M191 175 Q200 171 209 175" fill="none" />
+    <line x1="135" y1="175" x2="147" y2="175" />
+    <line x1="253" y1="175" x2="265" y2="175" />
+  </g>
+  <line x1="153" y1="168" x2="162" y2="184" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.32" stroke-linecap="round" />
+  <line x1="215" y1="168" x2="224" y2="184" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.32" stroke-linecap="round" />
+
+  <!-- 3D Sculpted Curly Hair -->
+  <g filter="url(#softShadow)">
+    <circle cx="151" cy="126" r="22" fill="url(#curl3D)" />
+    <circle cx="177" cy="107" r="26" fill="url(#curl3D)" />
+    <circle cx="212" cy="105" r="27" fill="url(#curl3D)" />
+    <circle cx="243" cy="121" r="23" fill="url(#curl3D)" />
+    <circle cx="137" cy="147" r="16" fill="url(#curl3D)" />
+    <circle cx="261" cy="147" r="16" fill="url(#curl3D)" />
+    <circle cx="164" cy="133" r="18" fill="url(#curl3D)" />
+    <circle cx="195" cy="124" r="20" fill="url(#curl3D)" />
+    <circle cx="227" cy="129" r="19" fill="url(#curl3D)" />
+    <circle cx="249" cy="139" r="14" fill="url(#curl3D)" />
+  </g>
+
+  <!-- Cool Blue Studio Rim Highlight on Hair -->
+  <path d="M148 104 Q200 74 252 108" fill="none" stroke="#61AFEF" stroke-width="2.2" stroke-opacity="0.55" stroke-linecap="round" />
+</svg>

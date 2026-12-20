@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #61afef;
+  --color-muted: #abb2bf;
+  --color-dark: #282c33;
+  --color-darker: #1e2125;
+  --font-mono: "Fira Code", monospace;
+}
+
+body {
+  font-family: 'Fira Code', monospace;
+  background-color: #0d1017;
+  color: #abb2bf;
+  overflow-x: hidden;
+}
+
+/* Use custom round cursor on desktop fine-pointer devices */
+@media (hover: hover) and (pointer: fine) {
+  body,
+  a,
+  button,
+  [role="button"] {
+    cursor: none !important;
+  }
+}
+
+/* Custom scrollbar matching dark cyber aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #1e2125;
+}
+::-webkit-scrollbar-thumb {
+  background: #3e4451;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #61afef;
+}
+
+/* Hide scrollbar utility across all browsers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+  width: 0px !important;
+  height: 0px !important;
+  background: transparent !important;
+}
+.no-scrollbar {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
