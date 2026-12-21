@@ -1,6 +1,6 @@
-# 🚀 Cyberpunk Minimalist Developer Portfolio
+# Portfolio
 
-This is a developer portfolio built directly from the Figma design (**Portfolio (Community)**) using **React 19**, **Vite 6**, and **Tailwind CSS 4**.
+This is a my developer portfolio built directly from the Figma design (**Portfolio (Community)**) using **React 19**, **Vite 6**, and **Tailwind CSS 4**.
 
 ---
 
@@ -39,12 +39,13 @@ portfolio/
 
 ## ⚡ Quick Start
 
-### 1. Open in VS Code
-You can open this project folder directly in VS Code by running:
+### 1. Clone & Open in VS Code
 ```bash
-code /Users/anshh/.gemini/antigravity/scratch/portfolio
+git clone https://github.com/anshhkathuria/Portfolio.git
+cd Portfolio
+npm install
+code .
 ```
-*(Or in VS Code: **File** &rarr; **Open Folder...** &rarr; select `/Users/anshh/.gemini/antigravity/scratch/portfolio`)*
 
 ### 2. Run the Live Website (Hot-Reload)
 In your VS Code terminal (or terminal app), run:
@@ -55,11 +56,9 @@ Open **[http://localhost:5173](http://localhost:5173)** in your browser. Any cha
 
 ### 3. How to Customize
 Everything is centralized in **`src/data/portfolioData.ts`**:
-* **Name & Role:** Change `"Elias"` to your name, and edit the role/tagline.
-* **Bio & Quote:** Change the paragraphs in `bio` and the Dr. Who quote.
-* **Projects:** Add or edit projects in `completeProjects` and `smallProjects`.
-* **Skills:** Update the lists under `skills`.
-* **Contacts & Socials:** Put your real GitHub, Discord, Twitter/X, and Email.
+* **Name & Role:** Edit `personal.name`, `role`, `tagline`, and `bio`.
+* **Projects & Research:** Update `projects`, `smallProjects`, and `research`.
+* **Skills & Contacts:** Update `skills`, `topSkillsProgress`, and `socials`.
 
 ---
 
